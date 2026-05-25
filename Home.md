@@ -1,5 +1,5 @@
 <div align="left">
-  <img src="pace.jpg" alt="Pace 1.0" width="55%">
+  <img src="https://github.com/Katsugachi/Pace-Lite-1.0/blob/main/pace.jpg" alt="Pace 1.0" width="55%">
 </div>
 <br>
 
