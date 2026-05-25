@@ -18,17 +18,18 @@ Official Stable Pace Lite: https://github.com/Katsugachi/Pace-Lite-1.0
 _p.s.a: It is important that although Pace is well tested, you should keep it in a folder securely in case something goes wrong. Pace is only AI and can make mistakes, including altering files and potentially breaking out of containment. It is recommended you deny it when it tries to run shell scripts_<br><br>
 smarter version of pace but only for text (non agent) for developers and stable model can be found at `dev-pace.py`
 ## Quickstart: Download Pace.py and run it 
+For Pace Lite, download all the files, throw them in a folder and run your corresponding pace file (windows or mac) to get started, ensure you are connected to home wifi and it should start automatically download Gemma 3 1B, and then from then on it should automatically load from memory (one time download, 750mb ish). <br><br>
 You can also download Pace + Pace.sh for mac or Pace.bat for windows which you can directly double click to run and launch Pace as long as they are in the same folder<br>
 Optional: Run via terminal to see errors:
 ```python
-python pace.py
+python dev-pace.py
 ```
 In the unlikely case an error might occur, switch to python 3.12 or install python 3.12 and then run the following in powershell:
 ```powershell
 py -3.12 -m venv .venv
 .\.venv\Scripts\Activate.ps1
 python -m pip install --upgrade pip setuptools wheel
-python pace.py
+python dev-pace.py
 ```
 
 ## Why You Should Use Pace
